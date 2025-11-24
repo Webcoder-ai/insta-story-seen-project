@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+           *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+       } 
+       html,body{
+        width: 100%;
+        height: 100%;
+
+       }
+       main{
+        width: 100%;
+        height: 100%;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+       }
+       .card{
+        width: 350px;
+        height: 450px;
+        background-color: white;
+        border-radius: 10px;
+        overflow: hidden;
+       }
+       .storyia{
+        width: 100%;
+        height: 120px;
+        /* background-color: red; */
+        border-bottom: 2px solid #dadada;
+        padding: 15px;
+        white-space: nowrap;
+        overflow-x: auto;
+        overflow-y: hidden;
+       }
+       .storyia::-webkit-scrollbar{
+        display: none;
+       }
+       .storyia .story{
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        border: 1px solid red;
+        overflow: hidden;
+        display: inline-block;
+       }
+       .story img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+       }
+       #full-screen{
+        width: 100%;
+        height: 100%;
+        /* background-color: red; */
+        display: none;
+        background-size: cover;
+       }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="card">
+            <div id="full-screen"></div>
+            <div class="storyia">
+            <div class="story"></div>
+               
+            </div>
+        </div>
+    </main>
+</body>
+<script src="script.js"></script>
+</html>
